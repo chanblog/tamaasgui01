@@ -1,0 +1,19 @@
+# Tamaas GUI Requirements
+# Core dependencies
+PyQt5>=5.15.0
+numpy>=1.21.0
+scipy>=1.7.0
+matplotlib>=3.5.0
+
+# Optional dependencies for advanced features
+pyvista>=0.35.0  # 3D visualization
+psutil>=5.8.0    # Performance monitoring
+requests>=2.25.0 # Auto-updater
+
+# Packaging dependencies (for deployment)
+PyInstaller>=5.0.0
+
+# Development dependencies (optional)
+pytest>=6.0.0
+black>=21.0.0
+flake8>=3.9.0

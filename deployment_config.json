@@ -1,0 +1,93 @@
+{
+  "version": "1.0.0",
+  "build_info": {
+    "platform": "windows",
+    "python_version": "3.9+",
+    "build_date": "2024-01-01",
+    "build_type": "development"
+  },
+  "packaging": {
+    "windows": {
+      "executable": {
+        "name": "TamaasGUI.exe",
+        "onefile": true,
+        "windowed": true
+      },
+      "installer": {
+        "name": "TamaasGUI_Setup.exe",
+        "company": "Tamaas Project",
+        "version": "1.0.0"
+      },
+      "portable": {
+        "name": "TamaasGUI_Portable.zip",
+        "include_data": true
+      }
+    },
+    "macos": {
+      "app": {
+        "name": "TamaasGUI.app",
+        "bundle_identifier": "com.tamaas.gui"
+      },
+      "dmg": {
+        "name": "TamaasGUI.dmg",
+        "volume_name": "Tamaas GUI"
+      }
+    },
+    "linux": {
+      "appimage": {
+        "name": "tamaas-gui.AppImage",
+        "arch": "x86_64"
+      },
+      "deb": {
+        "name": "tamaas-gui.deb",
+        "version": "1.0.0"
+      },
+      "snap": {
+        "name": "tamaas-gui.snap",
+        "confinement": "strict"
+      }
+    }
+  },
+  "update_settings": {
+    "auto_check": true,
+    "auto_download": false,
+    "check_interval": 7,
+    "update_url": "https://api.tamaas.org/updates/latest"
+  },
+  "dependencies": {
+    "core": [
+      "PyQt5>=5.15.0",
+      "numpy>=1.21.0",
+      "scipy>=1.7.0",
+      "matplotlib>=3.5.0"
+    ],
+    "optional": [
+      "pyvista>=0.35.0",
+      "psutil>=5.8.0",
+      "requests>=2.25.0"
+    ]
+  },
+  "files_to_include": [
+    "ui/",
+    "core/",
+    "solver/",
+    "visualization/",
+    "analysis/",
+    "postprocessing/",
+    "utils/",
+    "help/",
+    "deployment/",
+    "assets/",
+    "main.py",
+    "requirements.txt"
+  ],
+  "exclude_patterns": [
+    "__pycache__/",
+    "*.pyc",
+    "*.pyo",
+    ".git/",
+    ".github/",
+    "tests/",
+    "docs/"
+  ]
+}

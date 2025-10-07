@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python main.py)",
+      "Bash(timeout 10 python main.py)",
+      "Bash(pip install scipy psutil requests)",
+      "Bash(timeout 15 python main.py)",
+      "Bash(python -c \"import sys; print(''Python path:''); [print(p) for p in sys.path]; print(''\\nTesting imports:''); import scipy; print(''scipy OK''); import psutil; print(''psutil OK''); import requests; print(''requests OK'')\")",
+      "Bash(python test_app.py)",
+      "Bash(python run_app.py)",
+      "Bash(python verify_features.py)",
+      "Bash(python:*)",
+      "Bash(pip install:*)",
+      "WebSearch",
+      "Bash(dir D:Tamaas_GUI)",
+      "Bash(cat:*)",
+      "Bash(pip:*)",
+      "Bash(conda install:*)",
+      "Bash(conda search:*)",
+      "Bash(curl:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
